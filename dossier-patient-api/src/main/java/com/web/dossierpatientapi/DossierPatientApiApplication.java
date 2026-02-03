@@ -9,5 +9,4 @@ public class DossierPatientApiApplication {
     public static void main(String[] args) {
         SpringApplication.run(DossierPatientApiApplication.class, args);
     }
-
 }

@@ -1,6 +1,6 @@
 package com.web.dossierpatientapi.enums;
 
-public enum StatusRendezVous {
+public enum StatutRendezVous {
     PLANIFIE,
     EN_COURS,
     TERMINE,

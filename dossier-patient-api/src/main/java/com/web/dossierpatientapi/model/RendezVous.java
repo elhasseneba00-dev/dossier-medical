@@ -1,6 +1,6 @@
 package com.web.dossierpatientapi.model;
 
-import com.web.dossierpatientapi.enums.StatusRendezVous;
+import com.web.dossierpatientapi.enums.StatutRendezVous;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotNull;
 import lombok.*;
@@ -26,7 +26,7 @@ public class RendezVous extends BaseEntity {
     @Enumerated(EnumType.STRING)
     @Column(nullable = false)
     @Builder.Default
-    private StatusRendezVous status = StatusRendezVous.PLANIFIE;
+    private StatutRendezVous statut = StatutRendezVous.PLANIFIE;
 
     @Column(columnDefinition = "TEXT")
     private String notes;

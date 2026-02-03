@@ -5,7 +5,6 @@ spring:
     url: jdbc:postgresql://localhost:5432/dossier_patient_db
     username: elhas
     password: root
-    driver-class-name: org.postgresql.Driver
   jpa:
     hibernate:
       ddl-auto: update

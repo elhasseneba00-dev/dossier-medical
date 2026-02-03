@@ -5,6 +5,8 @@ import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import lombok.*;
 
+import java.time.LocalDateTime;
+
 @Entity
 @NoArgsConstructor
 @AllArgsConstructor
@@ -16,7 +18,7 @@ public class Consultation extends BaseEntity {
 
     @NotNull(message = "Date de consultation is mandatory")
     @Column(name = "date_consultation", nullable = false)
-    private String dateConsultation;
+    private LocalDateTime dateConsultation;
 
     @NotBlank(message = "Motif is mandatory")
     @Column(nullable = false, columnDefinition = "TEXT")
